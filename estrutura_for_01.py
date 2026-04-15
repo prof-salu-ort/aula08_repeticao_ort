@@ -1,8 +1,10 @@
+#A estrutura FOR repete a execução de um trecho de codigo um determinado numero de vezes
+
 #Imprimir os 10 primeiros numeros inteiros positivos
 #range --> (inicio [inclusivo], fim [exclusivo], incremento)
 for x in range(1, 11, 1):
     #O parametro end, indica o que sera feito apos cada impressão.
-    #O padrão do end, é pular uma linha a cada impressão.
+    #Por padrão o end, pula uma linha a cada impressão.
     print(x, end=' ')
 
 print()
